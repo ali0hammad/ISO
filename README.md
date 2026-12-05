@@ -1,4 +1,4 @@
-# ISO - AI Assistant
+# ISO - AI Assistant (Project PF Lab Semester 2)
 
 ISO is an AI-powered voice assistant, functioning similar to a personalized desktop companion. It uses speech recognition to listen to your voice, processes intents to perform tasks like searching Google, opening YouTube, or telling jokes, and responds via text-to-speech. For conversational and general queries, it utilizes the Gemini and Grok AI APIs.
 
